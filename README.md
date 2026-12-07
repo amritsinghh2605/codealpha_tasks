@@ -1,39 +1,46 @@
-# Handwritten Character Recognition
+# Credit Scoring Model
 
-## Project Overview
-This project uses a Convolutional Neural Network (CNN) to recognize handwritten digits from 0 to 9 using the MNIST dataset.
+## Internship
+CodeAlpha - Machine Learning Internship
 
-## Technologies Used
-- Python
-- TensorFlow
-- Keras
-- NumPy
-- Matplotlib
-- CNN
+## Project Objective
+To predict an individual's creditworthiness
+using machine learning classification algorithms.
 
 ## Dataset
-MNIST Handwritten Digits Dataset.
+German Credit Dataset (OpenML)
 
-- Training Images: 60,000
-- Testing Images: 10,000
-- Image Size: 28 x 28 pixels
+## Algorithms Used
+1. Logistic Regression
+2. Random Forest Classifier
 
-## Model
-The CNN model uses:
-- Convolutional Layers
-- Max Pooling
-- Flatten Layer
-- Dense Layer
-- Dropout
-- Softmax Output
+## Technologies
+- Python
+- Pandas
+- NumPy
+- Scikit-learn
+- Matplotlib
+- Seaborn
 
-## Model Evaluation
-The model is evaluated using test accuracy and test loss.
+## Model Performance
+Logistic Regression Accuracy: 70.5%
+Random Forest Accuracy: 76%
+
+Best Model: Random Forest
+
+## Features
+- Data preprocessing
+- Missing value checking
+- Model training
+- Model evaluation
+- ROC-AUC score
+- Confusion matrix
+- Credit prediction
 
 ## How to Run
-1. Open the notebook in Google Colab.
-2. Run all cells step by step.
-3. The trained model is saved as handwritten_character_model.keras.
 
-## Author
-Amrit Singh
+1. Install required libraries.
+2. Open the project folder.
+3. Run:
+
+python main.py
